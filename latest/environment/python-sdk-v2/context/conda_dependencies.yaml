@@ -15,5 +15,5 @@ dependencies:
     - certifi==2026.11.20
     - urllib3==2.8.0
     - paramiko==5.1.0
-    - idna==3.21
+    - idna==3.22
     - tqdm==4.70.1
