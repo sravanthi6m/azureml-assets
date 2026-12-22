@@ -3,7 +3,7 @@ azure-ai-ml==1.36.0
 azure-identity==1.27.1
 azureml-evaluate-mlflow==0.0.91
 ffmpeg-python==0.2.0
-langcodes==3.5.1
+langcodes==3.5.2
 sentencepiece==0.2.3
 accelerate==1.16.0
 wget==3.2
